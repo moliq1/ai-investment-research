@@ -720,8 +720,8 @@
       "sourceUrl": "https://finance.yahoo.com/quote/000333.SZ/history/",
       "previousClose": 92.49,
       "changePercent": 0.1,
-      "cashDividend": 0.5,
-      "rawPreviousClose": 92.99
+      "rawPreviousClose": 92.99,
+      "cashDividend": 0.5
     },
     {
       "code": "00300.HK",
