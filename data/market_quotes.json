@@ -7,11 +7,11 @@
       "market": "港股",
       "symbol": "3330.HK",
       "currency": "HK$",
-      "close": 14.47,
-      "closeDate": "2026-12-01",
+      "close": 14.27,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/3330.HK/history/",
-      "previousClose": 14.42,
-      "changePercent": 0.35
+      "previousClose": 14.47,
+      "changePercent": -1.38
     },
     {
       "code": "02259.HK",
@@ -19,11 +19,11 @@
       "market": "港股",
       "symbol": "2259.HK",
       "currency": "HK$",
-      "close": 117.7,
-      "closeDate": "2026-12-01",
+      "close": 113.8,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/2259.HK/history/",
-      "previousClose": 117.9,
-      "changePercent": -0.17
+      "previousClose": 117.7,
+      "changePercent": -3.31
     },
     {
       "code": "000807.SZ",
@@ -31,11 +31,11 @@
       "market": "A股",
       "symbol": "000807.SZ",
       "currency": "¥",
-      "close": 21.17,
-      "closeDate": "2026-12-01",
+      "close": 21.14,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/000807.SZ/history/",
-      "previousClose": 21.04,
-      "changePercent": 0.62
+      "previousClose": 21.17,
+      "changePercent": -0.14
     },
     {
       "code": "600988.SH",
@@ -43,11 +43,11 @@
       "market": "A股",
       "symbol": "600988.SS",
       "currency": "¥",
-      "close": 37.86,
-      "closeDate": "2026-12-01",
+      "close": 37.04,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/600988.SS/history/",
-      "previousClose": 37.93,
-      "changePercent": -0.18
+      "previousClose": 37.86,
+      "changePercent": -2.17
     },
     {
       "code": "06693.HK",
@@ -55,11 +55,11 @@
       "market": "港股",
       "symbol": "6693.HK",
       "currency": "HK$",
-      "close": 31.54,
-      "closeDate": "2026-12-01",
+      "close": 31.56,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/6693.HK/history/",
       "previousClose": 31.54,
-      "changePercent": 0.0
+      "changePercent": 0.06
     },
     {
       "code": "603993.SH",
@@ -67,11 +67,11 @@
       "market": "A股",
       "symbol": "603993.SS",
       "currency": "¥",
-      "close": 12.54,
-      "closeDate": "2026-12-01",
+      "close": 12.56,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/603993.SS/history/",
-      "previousClose": 12.75,
-      "changePercent": -1.65
+      "previousClose": 12.54,
+      "changePercent": 0.16
     },
     {
       "code": "03993.HK",
@@ -79,11 +79,11 @@
       "market": "港股",
       "symbol": "3993.HK",
       "currency": "HK$",
-      "close": 11.27,
-      "closeDate": "2026-12-01",
+      "close": 11.12,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/3993.HK/history/",
-      "previousClose": 11.37,
-      "changePercent": -0.88
+      "previousClose": 11.27,
+      "changePercent": -1.33
     },
     {
       "code": "01378.HK",
@@ -91,11 +91,11 @@
       "market": "港股",
       "symbol": "1378.HK",
       "currency": "HK$",
-      "close": 17.31,
-      "closeDate": "2026-12-01",
+      "close": 17.16,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/1378.HK/history/",
-      "previousClose": 17.43,
-      "changePercent": -0.69
+      "previousClose": 17.31,
+      "changePercent": -0.87
     },
     {
       "code": "000426.SZ",
@@ -103,11 +103,11 @@
       "market": "A股",
       "symbol": "000426.SZ",
       "currency": "¥",
-      "close": 21.18,
-      "closeDate": "2026-12-01",
+      "close": 21.32,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/000426.SZ/history/",
-      "previousClose": 21.62,
-      "changePercent": -2.04
+      "previousClose": 21.18,
+      "changePercent": 0.66
     },
     {
       "code": "601899.SH",
@@ -115,11 +115,11 @@
       "market": "A股",
       "symbol": "601899.SS",
       "currency": "¥",
-      "close": 24.75,
-      "closeDate": "2026-12-01",
+      "close": 24.26,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/601899.SS/history/",
-      "previousClose": 24.9,
-      "changePercent": -0.6
+      "previousClose": 24.75,
+      "changePercent": -1.98
     },
     {
       "code": "02899.HK",
@@ -127,11 +127,11 @@
       "market": "港股",
       "symbol": "2899.HK",
       "currency": "HK$",
-      "close": 25.54,
-      "closeDate": "2026-12-01",
+      "close": 25.02,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/2899.HK/history/",
-      "previousClose": 25.28,
-      "changePercent": 1.03
+      "previousClose": 25.54,
+      "changePercent": -2.04
     },
     {
       "code": "603799.SH",
@@ -139,11 +139,11 @@
       "market": "A股",
       "symbol": "603799.SS",
       "currency": "¥",
-      "close": 33.98,
-      "closeDate": "2026-12-01",
+      "close": 33.41,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/603799.SS/history/",
-      "previousClose": 33.14,
-      "changePercent": 2.53
+      "previousClose": 33.98,
+      "changePercent": -1.68
     },
     {
       "code": "02099.HK",
@@ -151,11 +151,11 @@
       "market": "港股",
       "symbol": "2099.HK",
       "currency": "HK$",
-      "close": 149.1,
-      "closeDate": "2026-12-01",
+      "close": 147.8,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/2099.HK/history/",
-      "previousClose": 150.8,
-      "changePercent": -1.13
+      "previousClose": 149.1,
+      "changePercent": -0.87
     },
     {
       "code": "688256.SH",
@@ -163,11 +163,11 @@
       "market": "A股",
       "symbol": "688256.SS",
       "currency": "¥",
-      "close": 1067.2,
-      "closeDate": "2026-12-01",
+      "close": 1090.0,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/688256.SS/history/",
-      "previousClose": 1144.99,
-      "changePercent": -6.79
+      "previousClose": 1067.2,
+      "changePercent": 2.14
     },
     {
       "code": "688347.SH",
@@ -175,11 +175,11 @@
       "market": "A股",
       "symbol": "688347.SS",
       "currency": "¥",
-      "close": 211.0,
-      "closeDate": "2026-12-01",
+      "close": 219.26,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/688347.SS/history/",
-      "previousClose": 227.05,
-      "changePercent": -7.07
+      "previousClose": 211.0,
+      "changePercent": 3.91
     },
     {
       "code": "01347.HK",
@@ -187,11 +187,11 @@
       "market": "港股",
       "symbol": "1347.HK",
       "currency": "HK$",
-      "close": 76.8,
-      "closeDate": "2026-12-01",
+      "close": 78.9,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/1347.HK/history/",
-      "previousClose": 79.8,
-      "changePercent": -3.76
+      "previousClose": 76.8,
+      "changePercent": 2.73
     },
     {
       "code": "688008.SH",
@@ -199,11 +199,11 @@
       "market": "A股",
       "symbol": "688008.SS",
       "currency": "¥",
-      "close": 151.84,
-      "closeDate": "2026-12-01",
+      "close": 155.16,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/688008.SS/history/",
-      "previousClose": 154.04,
-      "changePercent": -1.43
+      "previousClose": 151.84,
+      "changePercent": 2.19
     },
     {
       "code": "06809.HK",
@@ -211,11 +211,11 @@
       "market": "港股",
       "symbol": "6809.HK",
       "currency": "HK$",
-      "close": 173.4,
-      "closeDate": "2026-12-01",
+      "close": 176.6,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/6809.HK/history/",
-      "previousClose": 170.6,
-      "changePercent": 1.64
+      "previousClose": 173.4,
+      "changePercent": 1.85
     },
     {
       "code": "01888.HK",
@@ -223,11 +223,11 @@
       "market": "港股",
       "symbol": "1888.HK",
       "currency": "HK$",
-      "close": 26.18,
-      "closeDate": "2026-12-01",
+      "close": 26.66,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/1888.HK/history/",
-      "previousClose": 25.86,
-      "changePercent": 1.24
+      "previousClose": 26.18,
+      "changePercent": 1.83
     },
     {
       "code": "300408.SZ",
@@ -235,11 +235,11 @@
       "market": "A股",
       "symbol": "300408.SZ",
       "currency": "¥",
-      "close": 79.8,
-      "closeDate": "2026-12-01",
+      "close": 80.86,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/300408.SZ/history/",
-      "previousClose": 77.4,
-      "changePercent": 3.1
+      "previousClose": 79.8,
+      "changePercent": 1.33
     },
     {
       "code": "06951.HK",
@@ -247,11 +247,11 @@
       "market": "港股",
       "symbol": "6951.HK",
       "currency": "HK$",
-      "close": 67.25,
-      "closeDate": "2026-12-01",
+      "close": 68.7,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/6951.HK/history/",
-      "previousClose": 64.85,
-      "changePercent": 3.7
+      "previousClose": 67.25,
+      "changePercent": 2.16
     },
     {
       "code": "688183.SH",
@@ -259,11 +259,11 @@
       "market": "A股",
       "symbol": "688183.SS",
       "currency": "¥",
-      "close": 91.72,
-      "closeDate": "2026-12-01",
+      "close": 93.47,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/688183.SS/history/",
-      "previousClose": 98.31,
-      "changePercent": -6.7
+      "previousClose": 91.72,
+      "changePercent": 1.91
     },
     {
       "code": "688012.SH",
@@ -271,11 +271,11 @@
       "market": "A股",
       "symbol": "688012.SS",
       "currency": "¥",
-      "close": 275.93,
-      "closeDate": "2026-12-01",
+      "close": 279.88,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/688012.SS/history/",
-      "previousClose": 286.02,
-      "changePercent": -3.53
+      "previousClose": 275.93,
+      "changePercent": 1.43
     },
     {
       "code": "688498.SH",
@@ -283,11 +283,11 @@
       "market": "A股",
       "symbol": "688498.SS",
       "currency": "¥",
-      "close": 812.12,
-      "closeDate": "2026-12-01",
+      "close": 809.61,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/688498.SS/history/",
-      "previousClose": 816.0,
-      "changePercent": -0.48
+      "previousClose": 812.12,
+      "changePercent": -0.31
     },
     {
       "code": "600183.SH",
@@ -295,11 +295,11 @@
       "market": "A股",
       "symbol": "600183.SS",
       "currency": "¥",
-      "close": 74.18,
-      "closeDate": "2026-12-01",
+      "close": 77.85,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/600183.SS/history/",
-      "previousClose": 74.84,
-      "changePercent": -0.88
+      "previousClose": 74.18,
+      "changePercent": 4.95
     },
     {
       "code": "00522.HK",
@@ -307,11 +307,11 @@
       "market": "港股",
       "symbol": "0522.HK",
       "currency": "HK$",
-      "close": 92.65,
-      "closeDate": "2026-12-01",
+      "close": 94.0,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/0522.HK/history/",
-      "previousClose": 92.3,
-      "changePercent": 0.38
+      "previousClose": 92.65,
+      "changePercent": 1.46
     },
     {
       "code": "601869.SH",
@@ -319,11 +319,11 @@
       "market": "A股",
       "symbol": "601869.SS",
       "currency": "¥",
-      "close": 257.1,
-      "closeDate": "2026-12-01",
+      "close": 282.81,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/601869.SS/history/",
-      "previousClose": 243.58,
-      "changePercent": 5.55
+      "previousClose": 257.1,
+      "changePercent": 10.0
     },
     {
       "code": "06869.HK",
@@ -331,11 +331,11 @@
       "market": "港股",
       "symbol": "6869.HK",
       "currency": "HK$",
-      "close": 88.2,
-      "closeDate": "2026-12-01",
+      "close": 93.3,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/6869.HK/history/",
-      "previousClose": 88.3,
-      "changePercent": -0.11
+      "previousClose": 88.2,
+      "changePercent": 5.78
     },
     {
       "code": "300308.SZ",
@@ -343,11 +343,11 @@
       "market": "A股",
       "symbol": "300308.SZ",
       "currency": "¥",
-      "close": 494.81,
-      "closeDate": "2026-12-01",
+      "close": 494.61,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/300308.SZ/history/",
-      "previousClose": 532.19,
-      "changePercent": -7.02
+      "previousClose": 494.81,
+      "changePercent": -0.04
     },
     {
       "code": "03308.HK",
@@ -355,11 +355,11 @@
       "market": "港股",
       "symbol": "3308.HK",
       "currency": "HK$",
-      "close": 589.0,
-      "closeDate": "2026-12-01",
+      "close": 588.5,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/3308.HK/history/",
-      "previousClose": 616.5,
-      "changePercent": -4.46
+      "previousClose": 589.0,
+      "changePercent": -0.08
     },
     {
       "code": "601138.SH",
@@ -367,11 +367,11 @@
       "market": "A股",
       "symbol": "601138.SS",
       "currency": "¥",
-      "close": 43.88,
-      "closeDate": "2026-12-01",
+      "close": 44.46,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/601138.SS/history/",
-      "previousClose": 45.79,
-      "changePercent": -4.17
+      "previousClose": 43.88,
+      "changePercent": 1.32
     },
     {
       "code": "00992.HK",
@@ -379,11 +379,11 @@
       "market": "港股",
       "symbol": "0992.HK",
       "currency": "HK$",
-      "close": 18.69,
-      "closeDate": "2026-12-01",
+      "close": 18.81,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/0992.HK/history/",
-      "previousClose": 19.04,
-      "changePercent": -1.84
+      "previousClose": 18.69,
+      "changePercent": 0.64
     },
     {
       "code": "002353.SZ",
@@ -391,11 +391,11 @@
       "market": "A股",
       "symbol": "002353.SZ",
       "currency": "¥",
-      "close": 75.76,
-      "closeDate": "2026-12-01",
+      "close": 77.25,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/002353.SZ/history/",
-      "previousClose": 77.13,
-      "changePercent": -1.78
+      "previousClose": 75.76,
+      "changePercent": 1.97
     },
     {
       "code": "002851.SZ",
@@ -403,11 +403,11 @@
       "market": "A股",
       "symbol": "002851.SZ",
       "currency": "¥",
-      "close": 71.84,
-      "closeDate": "2026-12-01",
+      "close": 73.6,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/002851.SZ/history/",
-      "previousClose": 72.72,
-      "changePercent": -1.21
+      "previousClose": 71.84,
+      "changePercent": 2.45
     },
     {
       "code": "600875.SH",
@@ -415,11 +415,11 @@
       "market": "A股",
       "symbol": "600875.SS",
       "currency": "¥",
-      "close": 20.73,
-      "closeDate": "2026-12-01",
+      "close": 20.78,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/600875.SS/history/",
-      "previousClose": 20.84,
-      "changePercent": -0.53
+      "previousClose": 20.73,
+      "changePercent": 0.24
     },
     {
       "code": "01072.HK",
@@ -427,11 +427,11 @@
       "market": "港股",
       "symbol": "1072.HK",
       "currency": "HK$",
-      "close": 14.69,
-      "closeDate": "2026-12-01",
+      "close": 14.58,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/1072.HK/history/",
-      "previousClose": 14.88,
-      "changePercent": -1.28
+      "previousClose": 14.69,
+      "changePercent": -0.75
     },
     {
       "code": "01133.HK",
@@ -439,11 +439,11 @@
       "market": "港股",
       "symbol": "1133.HK",
       "currency": "HK$",
-      "close": 10.25,
-      "closeDate": "2026-12-01",
+      "close": 10.11,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/1133.HK/history/",
-      "previousClose": 10.15,
-      "changePercent": 0.99
+      "previousClose": 10.25,
+      "changePercent": -1.37
     },
     {
       "code": "300274.SZ",
@@ -451,11 +451,11 @@
       "market": "A股",
       "symbol": "300274.SZ",
       "currency": "¥",
-      "close": 75.01,
-      "closeDate": "2026-12-01",
+      "close": 74.27,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/300274.SZ/history/",
-      "previousClose": 77.77,
-      "changePercent": -3.55
+      "previousClose": 75.01,
+      "changePercent": -0.99
     },
     {
       "code": "300750.SZ",
@@ -463,11 +463,11 @@
       "market": "A股",
       "symbol": "300750.SZ",
       "currency": "¥",
-      "close": 220.0,
-      "closeDate": "2026-12-01",
+      "close": 212.8,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/300750.SZ/history/",
-      "previousClose": 218.8,
-      "changePercent": 0.55
+      "previousClose": 220.0,
+      "changePercent": -3.27
     },
     {
       "code": "03750.HK",
@@ -475,11 +475,11 @@
       "market": "港股",
       "symbol": "3750.HK",
       "currency": "HK$",
-      "close": 329.0,
-      "closeDate": "2026-12-01",
+      "close": 323.2,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/3750.HK/history/",
-      "previousClose": 320.8,
-      "changePercent": 2.56
+      "previousClose": 329.0,
+      "changePercent": -1.76
     },
     {
       "code": "600276.SH",
@@ -487,11 +487,11 @@
       "market": "A股",
       "symbol": "600276.SS",
       "currency": "¥",
-      "close": 48.18,
-      "closeDate": "2026-12-01",
+      "close": 47.74,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/600276.SS/history/",
-      "previousClose": 49.0,
-      "changePercent": -1.67
+      "previousClose": 48.18,
+      "changePercent": -0.91
     },
     {
       "code": "01276.HK",
@@ -499,11 +499,11 @@
       "market": "港股",
       "symbol": "1276.HK",
       "currency": "HK$",
-      "close": 46.1,
-      "closeDate": "2026-12-01",
+      "close": 45.7,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/1276.HK/history/",
-      "previousClose": 47.2,
-      "changePercent": -2.33
+      "previousClose": 46.1,
+      "changePercent": -0.87
     },
     {
       "code": "603259.SH",
@@ -511,11 +511,11 @@
       "market": "A股",
       "symbol": "603259.SS",
       "currency": "¥",
-      "close": 150.99,
-      "closeDate": "2026-12-01",
+      "close": 149.8,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/603259.SS/history/",
-      "previousClose": 153.5,
-      "changePercent": -1.64
+      "previousClose": 150.99,
+      "changePercent": -0.79
     },
     {
       "code": "02359.HK",
@@ -523,11 +523,11 @@
       "market": "港股",
       "symbol": "2359.HK",
       "currency": "HK$",
-      "close": 194.3,
-      "closeDate": "2026-12-01",
+      "close": 193.3,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/2359.HK/history/",
-      "previousClose": 197.5,
-      "changePercent": -1.62
+      "previousClose": 194.3,
+      "changePercent": -0.51
     },
     {
       "code": "01651.HK",
@@ -535,11 +535,11 @@
       "market": "港股",
       "symbol": "1651.HK",
       "currency": "HK$",
-      "close": 36.12,
-      "closeDate": "2026-12-01",
+      "close": 35.84,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/1651.HK/history/",
-      "previousClose": 36.58,
-      "changePercent": -1.26
+      "previousClose": 36.12,
+      "changePercent": -0.78
     },
     {
       "code": "02386.HK",
@@ -547,11 +547,11 @@
       "market": "港股",
       "symbol": "2386.HK",
       "currency": "HK$",
-      "close": 5.685,
-      "closeDate": "2026-12-01",
+      "close": 5.67,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/2386.HK/history/",
-      "previousClose": 5.67,
-      "changePercent": 0.26
+      "previousClose": 5.685,
+      "changePercent": -0.26
     },
     {
       "code": "600938.SH",
@@ -559,11 +559,11 @@
       "market": "A股",
       "symbol": "600938.SS",
       "currency": "¥",
-      "close": 30.9,
-      "closeDate": "2026-12-01",
+      "close": 30.85,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/600938.SS/history/",
-      "previousClose": 30.88,
-      "changePercent": 0.06
+      "previousClose": 30.9,
+      "changePercent": -0.16
     },
     {
       "code": "00883.HK",
@@ -571,11 +571,11 @@
       "market": "港股",
       "symbol": "0883.HK",
       "currency": "HK$",
-      "close": 21.44,
-      "closeDate": "2026-12-01",
+      "close": 21.32,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/0883.HK/history/",
-      "previousClose": 21.34,
-      "changePercent": 0.47
+      "previousClose": 21.44,
+      "changePercent": -0.56
     },
     {
       "code": "601857.SH",
@@ -583,11 +583,11 @@
       "market": "A股",
       "symbol": "601857.SS",
       "currency": "¥",
-      "close": 12.55,
-      "closeDate": "2026-12-01",
+      "close": 12.65,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/601857.SS/history/",
-      "previousClose": 12.43,
-      "changePercent": 0.97
+      "previousClose": 12.55,
+      "changePercent": 0.8
     },
     {
       "code": "00857.HK",
@@ -595,11 +595,11 @@
       "market": "港股",
       "symbol": "0857.HK",
       "currency": "HK$",
-      "close": 9.615,
-      "closeDate": "2026-12-01",
+      "close": 9.61,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/0857.HK/history/",
-      "previousClose": 9.625,
-      "changePercent": -0.1
+      "previousClose": 9.615,
+      "changePercent": -0.05
     },
     {
       "code": "601088.SH",
@@ -607,11 +607,11 @@
       "market": "A股",
       "symbol": "601088.SS",
       "currency": "¥",
-      "close": 49.97,
-      "closeDate": "2026-12-01",
+      "close": 49.7,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/601088.SS/history/",
-      "previousClose": 50.35,
-      "changePercent": -0.75
+      "previousClose": 49.97,
+      "changePercent": -0.54
     },
     {
       "code": "01088.HK",
@@ -619,11 +619,11 @@
       "market": "港股",
       "symbol": "1088.HK",
       "currency": "HK$",
-      "close": 39.88,
-      "closeDate": "2026-12-01",
+      "close": 39.0,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/1088.HK/history/",
-      "previousClose": 39.44,
-      "changePercent": 1.12
+      "previousClose": 39.88,
+      "changePercent": -2.21
     },
     {
       "code": "600985.SH",
@@ -631,11 +631,11 @@
       "market": "A股",
       "symbol": "600985.SS",
       "currency": "¥",
-      "close": 14.28,
-      "closeDate": "2026-12-01",
+      "close": 14.1,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/600985.SS/history/",
-      "previousClose": 14.01,
-      "changePercent": 1.93
+      "previousClose": 14.28,
+      "changePercent": -1.26
     },
     {
       "code": "600188.SH",
@@ -643,11 +643,11 @@
       "market": "A股",
       "symbol": "600188.SS",
       "currency": "¥",
-      "close": 17.0,
-      "closeDate": "2026-12-01",
+      "close": 16.46,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/600188.SS/history/",
-      "previousClose": 16.76,
-      "changePercent": 1.43
+      "previousClose": 17.0,
+      "changePercent": -3.18
     },
     {
       "code": "01171.HK",
@@ -655,11 +655,11 @@
       "market": "港股",
       "symbol": "1171.HK",
       "currency": "HK$",
-      "close": 10.95,
-      "closeDate": "2026-12-01",
+      "close": 10.67,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/1171.HK/history/",
-      "previousClose": 10.63,
-      "changePercent": 3.01
+      "previousClose": 10.95,
+      "changePercent": -2.56
     },
     {
       "code": "601225.SH",
@@ -667,11 +667,11 @@
       "market": "A股",
       "symbol": "601225.SS",
       "currency": "¥",
-      "close": 27.95,
-      "closeDate": "2026-12-01",
+      "close": 27.8,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/601225.SS/history/",
-      "previousClose": 27.14,
-      "changePercent": 2.98
+      "previousClose": 27.95,
+      "changePercent": -0.54
     },
     {
       "code": "600900.SH",
@@ -679,11 +679,11 @@
       "market": "A股",
       "symbol": "600900.SS",
       "currency": "¥",
-      "close": 31.26,
-      "closeDate": "2026-12-01",
+      "close": 30.94,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/600900.SS/history/",
-      "previousClose": 31.03,
-      "changePercent": 0.74
+      "previousClose": 31.26,
+      "changePercent": -1.02
     },
     {
       "code": "002475.SZ",
@@ -691,11 +691,11 @@
       "market": "A股",
       "symbol": "002475.SZ",
       "currency": "¥",
-      "close": 50.03,
-      "closeDate": "2026-12-01",
+      "close": 49.61,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/002475.SZ/history/",
-      "previousClose": 51.02,
-      "changePercent": -1.94
+      "previousClose": 50.03,
+      "changePercent": -0.84
     },
     {
       "code": "02475.HK",
@@ -703,11 +703,11 @@
       "market": "港股",
       "symbol": "2475.HK",
       "currency": "HK$",
-      "close": 51.8,
-      "closeDate": "2026-12-01",
+      "close": 49.44,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/2475.HK/history/",
-      "previousClose": 51.55,
-      "changePercent": 0.48
+      "previousClose": 51.8,
+      "changePercent": -4.56
     },
     {
       "code": "000333.SZ",
@@ -715,11 +715,11 @@
       "market": "A股",
       "symbol": "000333.SZ",
       "currency": "¥",
-      "close": 92.5,
-      "closeDate": "2026-12-01",
+      "close": 91.78,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/000333.SZ/history/",
-      "previousClose": 92.58,
-      "changePercent": -0.09
+      "previousClose": 92.5,
+      "changePercent": -0.78
     },
     {
       "code": "00300.HK",
@@ -727,11 +727,11 @@
       "market": "港股",
       "symbol": "0300.HK",
       "currency": "HK$",
-      "close": 99.75,
-      "closeDate": "2026-12-01",
+      "close": 99.3,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/0300.HK/history/",
-      "previousClose": 100.1,
-      "changePercent": -0.35
+      "previousClose": 99.75,
+      "changePercent": -0.45
     },
     {
       "code": "601398.SH",
@@ -739,11 +739,11 @@
       "market": "A股",
       "symbol": "601398.SS",
       "currency": "¥",
-      "close": 9.07,
-      "closeDate": "2026-12-01",
+      "close": 9.1,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/601398.SS/history/",
-      "previousClose": 9.0,
-      "changePercent": 0.78
+      "previousClose": 9.07,
+      "changePercent": 0.33
     },
     {
       "code": "01398.HK",
@@ -751,11 +751,11 @@
       "market": "港股",
       "symbol": "1398.HK",
       "currency": "HK$",
-      "close": 7.8,
-      "closeDate": "2026-12-01",
+      "close": 7.795,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/1398.HK/history/",
-      "previousClose": 7.69,
-      "changePercent": 1.43
+      "previousClose": 7.8,
+      "changePercent": -0.06
     },
     {
       "code": "00005.HK",
@@ -763,11 +763,11 @@
       "market": "港股",
       "symbol": "0005.HK",
       "currency": "HK$",
-      "close": 129.9,
-      "closeDate": "2026-12-01",
+      "close": 130.8,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/0005.HK/history/",
-      "previousClose": 130.5,
-      "changePercent": -0.46
+      "previousClose": 129.9,
+      "changePercent": 0.69
     },
     {
       "code": "600036.SH",
@@ -775,11 +775,11 @@
       "market": "A股",
       "symbol": "600036.SS",
       "currency": "¥",
-      "close": 42.34,
-      "closeDate": "2026-12-01",
+      "close": 41.99,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/600036.SS/history/",
-      "previousClose": 41.99,
-      "changePercent": 0.83
+      "previousClose": 42.34,
+      "changePercent": -0.83
     },
     {
       "code": "03968.HK",
@@ -787,11 +787,11 @@
       "market": "港股",
       "symbol": "3968.HK",
       "currency": "HK$",
-      "close": 52.45,
-      "closeDate": "2026-12-01",
+      "close": 52.2,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/3968.HK/history/",
-      "previousClose": 51.95,
-      "changePercent": 0.96
+      "previousClose": 52.45,
+      "changePercent": -0.48
     },
     {
       "code": "600887.SH",
@@ -799,11 +799,11 @@
       "market": "A股",
       "symbol": "600887.SS",
       "currency": "¥",
-      "close": 32.85,
-      "closeDate": "2026-12-01",
+      "close": 33.03,
+      "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/600887.SS/history/",
-      "previousClose": 32.44,
-      "changePercent": 1.26
+      "previousClose": 32.85,
+      "changePercent": 0.55
     }
   ]
 }
