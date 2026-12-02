@@ -4529,7 +4529,7 @@ TTM归母净利润 = 2025全年约517.77亿元 − 2025年前三季378.64亿元 
 - [11-20会计估计变更公告](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12716970)；[港交所专项报告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1120/2026112001371_c.pdf)。
 - 2026-12-02 [A股Investing收盘](https://cn.investing.com/equities/china-mobile-ltd-historical-data)、[H股Yahoo收盘](https://finance.yahoo.com/quote/0941.HK/history/)、[H股交叉核对](https://hk.marketscreener.com/quote/stock/CHINA-MOBILE-LIMITED-1412723/quotes/)、[中国货币网中间价](https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2)。A股个别供应商数据冲突，选用Investing已完成交易日数据，未直接核验交易所原档。
 - [同花顺预测](https://basic.10jqka.com.cn/600941/worth.html)：前次聊天记录2026-12-02截面2026/27/28E归母1311/1349/1401亿（2026E 13家、2028E 12家）；本次未重新冻结逐家明细，仅低置信参考。
-- 原始 ChatGPT 对话链接：未取得可核实的分享 URL；原对话为2026-12-02中国移动成长质量与估值预期差一体化分析。
+- 原始 ChatGPT 对话链接：未取得可核实的分享 URL；原研究对话：2026-12-02中国移动成长质量与估值预期差一体化分析。
 
 ## 三、新增公司模板（复制使用）
 
