@@ -163,7 +163,7 @@
       "market": "A股",
       "symbol": "688256.SS",
       "currency": "¥",
-      "close": 1090.0,
+      "close": 1090,
       "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/688256.SS/history/",
       "previousClose": 1067.2,
@@ -178,7 +178,7 @@
       "close": 219.26,
       "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/688347.SS/history/",
-      "previousClose": 211.0,
+      "previousClose": 211,
       "changePercent": 3.91
     },
     {
@@ -307,7 +307,7 @@
       "market": "港股",
       "symbol": "0522.HK",
       "currency": "HK$",
-      "close": 94.0,
+      "close": 94,
       "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/0522.HK/history/",
       "previousClose": 92.65,
@@ -323,7 +323,7 @@
       "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/601869.SS/history/",
       "previousClose": 257.1,
-      "changePercent": 10.0
+      "changePercent": 10
     },
     {
       "code": "06869.HK",
@@ -358,7 +358,7 @@
       "close": 588.5,
       "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/3308.HK/history/",
-      "previousClose": 589.0,
+      "previousClose": 589,
       "changePercent": -0.08
     },
     {
@@ -466,7 +466,7 @@
       "close": 212.8,
       "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/300750.SZ/history/",
-      "previousClose": 220.0,
+      "previousClose": 220,
       "changePercent": -3.27
     },
     {
@@ -478,7 +478,7 @@
       "close": 323.2,
       "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/3750.HK/history/",
-      "previousClose": 329.0,
+      "previousClose": 329,
       "changePercent": -1.76
     },
     {
@@ -619,7 +619,7 @@
       "market": "港股",
       "symbol": "1088.HK",
       "currency": "HK$",
-      "close": 39.0,
+      "close": 39,
       "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/1088.HK/history/",
       "previousClose": 39.88,
@@ -646,7 +646,7 @@
       "close": 16.46,
       "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/600188.SS/history/",
-      "previousClose": 17.0,
+      "previousClose": 17,
       "changePercent": -3.18
     },
     {
@@ -804,6 +804,30 @@
       "sourceUrl": "https://finance.yahoo.com/quote/600887.SS/history/",
       "previousClose": 32.85,
       "changePercent": 0.55
+    },
+    {
+      "code": "600941.SH",
+      "name": "中国移动",
+      "market": "A股",
+      "symbol": "600941.SS",
+      "currency": "¥",
+      "close": 103.41,
+      "closeDate": "2026-12-02",
+      "sourceUrl": "https://cn.investing.com/equities/china-mobile-ltd-historical-data",
+      "previousClose": 104.38,
+      "changePercent": -0.93
+    },
+    {
+      "code": "00941.HK",
+      "name": "中国移动",
+      "market": "港股",
+      "symbol": "0941.HK",
+      "currency": "HK$",
+      "close": 77.95,
+      "closeDate": "2026-12-02",
+      "sourceUrl": "https://finance.yahoo.com/quote/0941.HK/history/",
+      "previousClose": 78.5,
+      "changePercent": -0.7
     }
   ]
 }
