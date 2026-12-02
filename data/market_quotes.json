@@ -674,6 +674,18 @@
       "changePercent": -0.54
     },
     {
+      "code": "00836.HK",
+      "name": "华润电力",
+      "market": "港股",
+      "symbol": "0836.HK",
+      "currency": "HK$",
+      "close": 20.14,
+      "closeDate": "2026-12-01",
+      "sourceUrl": "https://stockanalysis.com/quote/hkg/0836/history/",
+      "previousClose": 19.63,
+      "changePercent": 2.6
+    },
+    {
       "code": "600900.SH",
       "name": "长江电力",
       "market": "A股",
@@ -835,7 +847,7 @@
       "market": "A股",
       "symbol": "601919.SS",
       "currency": "¥",
-      "close": 18.0,
+      "close": 18,
       "closeDate": "2026-12-02",
       "sourceUrl": "https://finance.yahoo.com/quote/601919.SS/history/",
       "previousClose": 17.76,
