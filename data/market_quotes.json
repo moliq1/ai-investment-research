@@ -835,11 +835,11 @@
       "market": "A股",
       "symbol": "601919.SS",
       "currency": "¥",
-      "close": 17.76,
-      "closeDate": "2026-12-01",
-      "sourceUrl": "https://cn.investing.com/equities/china-cosco-historical-data",
-      "previousClose": 17.52,
-      "changePercent": 1.37
+      "close": 18.0,
+      "closeDate": "2026-12-02",
+      "sourceUrl": "https://finance.yahoo.com/quote/601919.SS/history/",
+      "previousClose": 17.76,
+      "changePercent": 1.35
     },
     {
       "code": "01919.HK",
@@ -847,11 +847,11 @@
       "market": "港股",
       "symbol": "1919.HK",
       "currency": "HK$",
-      "close": 17.43,
-      "closeDate": "2026-12-01",
-      "sourceUrl": "https://www.investing.com/equities/china-cosco-holdings-historical-data",
-      "previousClose": 17.15,
-      "changePercent": 1.63
+      "close": 17.61,
+      "closeDate": "2026-12-02",
+      "sourceUrl": "https://finance.yahoo.com/quote/1919.HK/history/",
+      "previousClose": 17.43,
+      "changePercent": 1.03
     }
   ]
 }
