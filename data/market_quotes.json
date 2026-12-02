@@ -828,6 +828,30 @@
       "sourceUrl": "https://finance.yahoo.com/quote/0941.HK/history/",
       "previousClose": 78.5,
       "changePercent": -0.7
+    },
+    {
+      "code": "601919.SH",
+      "name": "中远海控",
+      "market": "A股",
+      "symbol": "601919.SS",
+      "currency": "¥",
+      "close": 17.76,
+      "closeDate": "2026-12-01",
+      "sourceUrl": "https://cn.investing.com/equities/china-cosco-historical-data",
+      "previousClose": 17.52,
+      "changePercent": 1.37
+    },
+    {
+      "code": "01919.HK",
+      "name": "中远海控",
+      "market": "港股",
+      "symbol": "1919.HK",
+      "currency": "HK$",
+      "close": 17.43,
+      "closeDate": "2026-12-01",
+      "sourceUrl": "https://www.investing.com/equities/china-cosco-holdings-historical-data",
+      "previousClose": 17.15,
+      "changePercent": 1.63
     }
   ]
 }
