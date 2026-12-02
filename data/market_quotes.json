@@ -679,11 +679,11 @@
       "market": "港股",
       "symbol": "0836.HK",
       "currency": "HK$",
-      "close": 20.14,
-      "closeDate": "2026-12-01",
-      "sourceUrl": "https://stockanalysis.com/quote/hkg/0836/history/",
-      "previousClose": 19.63,
-      "changePercent": 2.6
+      "close": 20.18,
+      "closeDate": "2026-12-02",
+      "sourceUrl": "https://finance.yahoo.com/quote/0836.HK/history/",
+      "previousClose": 20.14,
+      "changePercent": 0.2
     },
     {
       "code": "600900.SH",
@@ -871,11 +871,11 @@
       "market": "A股",
       "symbol": "600177.SS",
       "currency": "¥",
-      "close": 9.24,
-      "closeDate": "2026-12-01",
-      "sourceUrl": "https://cn.investing.com/equities/youngor-group-historical-data",
-      "previousClose": 9.05,
-      "changePercent": 2.1
+      "close": 9.16,
+      "closeDate": "2026-12-02",
+      "sourceUrl": "https://finance.yahoo.com/quote/600177.SS/history/",
+      "previousClose": 9.24,
+      "changePercent": -0.87
     }
   ]
 }
