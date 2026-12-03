@@ -538,8 +538,8 @@
       "close": 35.02,
       "closeDate": "2026-12-03",
       "sourceUrl": "https://finance.yahoo.com/quote/1651.HK/history/",
-      "previousClose": null,
-      "changePercent": null
+      "previousClose": 35.84,
+      "changePercent": -2.29
     },
     {
       "code": "02386.HK",
