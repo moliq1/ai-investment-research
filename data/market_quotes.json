@@ -866,6 +866,18 @@
       "changePercent": 1.03
     },
     {
+      "code": "03306.HK",
+      "name": "江南布衣",
+      "market": "港股",
+      "symbol": "3306.HK",
+      "currency": "HK$",
+      "close": 22.28,
+      "closeDate": "2026-12-01",
+      "sourceUrl": "https://cn.investing.com/equities/jnby-design-ltd-historical-data",
+      "previousClose": null,
+      "changePercent": null
+    },
+    {
       "code": "600177.SH",
       "name": "雅戈尔",
       "market": "A股",
