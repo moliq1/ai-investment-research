@@ -4725,7 +4725,7 @@ TTM归母净利润 = 2025全年约517.77亿元 − 2025年前三季378.64亿元 
 
 #### 原始聊天与研究来源
 
-- 原始 ChatGPT 对话链接：未取得可核实的分享 URL；2026-12-03 江南布衣成长质量与估值预期差一体化分析（聊天草稿，不是旧Git模型）。
+- 原始 ChatGPT 对话链接：未取得可核实的分享 URL；原研究对话：2026-12-03 江南布衣成长质量与估值预期差一体化分析（聊天草稿，不是旧Git模型）。
 - [FY2026年度业绩及年报全文](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0909/2026090901121.pdf)；[11月股份月报转载](https://www.cfi.cn/p20261201001431.html)；[公司公告](https://www.jiangnanbuyigroup.com.cn/group/t/investor_pdf2_data/1)；[历史行情](https://cn.investing.com/equities/jnby-design-ltd-historical-data)；[官方汇率](https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2)；[独立报告](../reports/jnby-design/2026FY.md)。
 
 ### 52. 雅戈尔（600177.SH）
