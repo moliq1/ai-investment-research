@@ -108,6 +108,8 @@ assert.ok(data.items.some(x=>x.code==='601899.SH'),'Zijin A stock missing');
 assert.ok(data.items.some(x=>x.code==='02899.HK'),'Zijin H stock missing');
 assert.equal(data.sectors.length,new Set(data.items.map(x=>x.sector)).size);
 assert.ok(data.sectors.includes('计算机与AI基础设施'));
+assert.ok(data.sectors.includes('智能物联与安防'));
+assert.ok(data.items.some(x=>x.code==='002415.SZ'),'Hikvision first coverage missing');
 assert.ok(data.items.some(x=>x.code==='00992.HK'),'Lenovo first coverage missing');
 assert.ok(data.items.some(x=>x.code==='00005.HK'),'HSBC coverage missing');
 assert.ok(data.items.some(x=>x.code==='600036.SH'),'CMB A coverage missing');
