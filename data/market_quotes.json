@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "quotes": [
     {
+      "code": "600489.SH",
+      "name": "中金黄金",
+      "market": "A股",
+      "symbol": "600489.SS",
+      "currency": "¥",
+      "close": 18.9,
+      "closeDate": "2026-12-09",
+      "sourceUrl": "https://stock.stockstar.com/RB2026120900022231.shtml",
+      "previousClose": 19.24,
+      "changePercent": -1.77
+    },
+    {
       "code": "03330.HK",
       "name": "灵宝黄金",
       "market": "港股",
