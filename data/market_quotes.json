@@ -746,6 +746,16 @@
       "changePercent": -0.3
     },
     {
+      "code": "02888.HK",
+      "name": "渣打集团",
+      "market": "港股",
+      "symbol": "2888.HK",
+      "currency": "HK$",
+      "close": 197.1,
+      "closeDate": "2026-12-09",
+      "sourceUrl": "https://stockanalysis.com/quote/hkg/2888/history/"
+    },
+    {
       "code": "601398.SH",
       "name": "工商银行",
       "market": "A股",
