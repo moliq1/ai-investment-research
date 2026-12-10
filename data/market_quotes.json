@@ -79,7 +79,7 @@
       "market": "港股",
       "symbol": "3993.HK",
       "currency": "HK$",
-      "close": 11.0,
+      "close": 11,
       "closeDate": "2026-12-09",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03993%2Cday%2C%2C%2C10%2Cqfq",
       "previousClose": 11.14,
@@ -154,7 +154,7 @@
       "close": 150.6,
       "closeDate": "2026-12-09",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk02099%2Cday%2C%2C%2C10%2Cqfq",
-      "previousClose": 154.0,
+      "previousClose": 154,
       "changePercent": -2.21
     },
     {
@@ -334,7 +334,7 @@
       "close": 81.15,
       "closeDate": "2026-12-09",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk06869%2Cday%2C%2C%2C10%2Cqfq",
-      "previousClose": 84.0,
+      "previousClose": 84,
       "changePercent": -3.39
     },
     {
@@ -346,7 +346,7 @@
       "close": 404.52,
       "closeDate": "2026-12-09",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz300308%2Cday%2C%2C%2C10%2Cqfq",
-      "previousClose": 417.0,
+      "previousClose": 417,
       "changePercent": -2.99
     },
     {
@@ -358,7 +358,7 @@
       "close": 482.6,
       "closeDate": "2026-12-09",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03308%2Cday%2C%2C%2C10%2Cqfq",
-      "previousClose": 510.0,
+      "previousClose": 510,
       "changePercent": -5.37
     },
     {
@@ -667,7 +667,7 @@
       "market": "A股",
       "symbol": "601225.SS",
       "currency": "¥",
-      "close": 29.0,
+      "close": 29,
       "closeDate": "2026-12-09",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601225%2Cday%2C%2C%2C10%2Cqfq",
       "previousClose": 28.52,
@@ -739,7 +739,7 @@
       "market": "港股",
       "symbol": "0300.HK",
       "currency": "HK$",
-      "close": 101.0,
+      "close": 101,
       "closeDate": "2026-12-09",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk00300%2Cday%2C%2C%2C10%2Cqfq",
       "previousClose": 101.3,
@@ -778,7 +778,7 @@
       "close": 127.5,
       "closeDate": "2026-12-09",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk00005%2Cday%2C%2C%2C10%2Cqfq",
-      "previousClose": 129.0,
+      "previousClose": 129,
       "changePercent": -1.16
     },
     {
@@ -804,6 +804,18 @@
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03968%2Cday%2C%2C%2C10%2Cqfq",
       "previousClose": 51.85,
       "changePercent": 0.48
+    },
+    {
+      "code": "600519.SH",
+      "name": "贵州茅台",
+      "market": "A股",
+      "symbol": "600519.SS",
+      "currency": "¥",
+      "close": 1523,
+      "closeDate": "2026-12-09",
+      "sourceUrl": "https://stock.stockstar.com/RB2026120900022257.shtml",
+      "previousClose": 1502,
+      "changePercent": 1.4
     },
     {
       "code": "600887.SH",
