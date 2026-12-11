@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "quotes": [
     {
+      "code": "01818.HK",
+      "name": "招金矿业",
+      "market": "港股",
+      "symbol": "1818.HK",
+      "currency": "HK$",
+      "close": 16.36,
+      "closeDate": "2026-12-10",
+      "sourceUrl": "https://www.investing.com/equities/zhaojin-mining-historical-data",
+      "previousClose": 16.7,
+      "changePercent": -2.04
+    },
+    {
       "code": "600489.SH",
       "name": "中金黄金",
       "market": "A股",
@@ -94,7 +106,7 @@
       "close": 10.92,
       "closeDate": "2026-12-10",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk03993%2Cday%2C%2C%2C10%2Cqfq",
-      "previousClose": 11.0,
+      "previousClose": 11,
       "changePercent": -0.73
     },
     {
@@ -682,7 +694,7 @@
       "close": 29.2,
       "closeDate": "2026-12-10",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601225%2Cday%2C%2C%2C10%2Cqfq",
-      "previousClose": 29.0,
+      "previousClose": 29,
       "changePercent": 0.69
     },
     {
@@ -754,7 +766,7 @@
       "close": 101.6,
       "closeDate": "2026-12-10",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=hk00300%2Cday%2C%2C%2C10%2Cqfq",
-      "previousClose": 101.0,
+      "previousClose": 101,
       "changePercent": 0.59
     },
     {
@@ -838,7 +850,7 @@
       "close": 1525.52,
       "closeDate": "2026-12-10",
       "sourceUrl": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600519%2Cday%2C%2C%2C10%2Cqfq",
-      "previousClose": 1523.0,
+      "previousClose": 1523,
       "changePercent": 0.17
     },
     {
