@@ -782,6 +782,18 @@
       "changePercent": -0.45
     },
     {
+      "code": "02328.HK",
+      "name": "中国财险",
+      "market": "港股",
+      "symbol": "2328.HK",
+      "currency": "HK$",
+      "close": 16.83,
+      "closeDate": "2026-12-11",
+      "sourceUrl": "https://www.google.com/finance/quote/2328%3AHKG?hl=en",
+      "previousClose": 16.59,
+      "changePercent": 1.45
+    },
+    {
       "code": "02888.HK",
       "name": "渣打集团",
       "market": "港股",
