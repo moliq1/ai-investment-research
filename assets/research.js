@@ -162,15 +162,58 @@ function parseMarkdown(text){
 const state={db:null,quotes:new Map(),term:'',market:'全部',layout:'cards',opFilter:'all',opSector:'全部',quoteFingerprint:'',lastQuoteCheck:0,lastQuoteSuccess:0,quoteError:false};
 let quoteRequest=null;
 const routeCompany=item=>'#/company/'+encode(item.code);
-// Use Tonghuashun for all stocks. Its HK tickers require >= 4 digits:
-// 00522.HK -> HK0522, 00992.HK -> HK0992, 02899.HK -> HK2899.
-function marketPage(item){
+// External navigation preference is independent of the closing-price feed.
+const MARKET_PROVIDER_KEY='alpha-atlas-market-provider';
+const MARKET_PROVIDERS={ths:'同花顺',xueqiu:'雪球'};
+function normalizeMarketProvider(value){return value==='xueqiu'?'xueqiu':'ths'}
+let marketProvider='ths';
+try{marketProvider=normalizeMarketProvider(window.localStorage.getItem(MARKET_PROVIDER_KEY))}catch(_){}
+function getMarketProvider(){return marketProvider}
+function marketPage(item,provider=marketProvider){
  const match=String(item.code||'').match(/^(\d{5,6})\.(SH|SZ|HK)$/);
  if(!match)return null;
  const [,digits,market]=match;
+ if(market==='HK'&&digits.length!==5||market!=='HK'&&digits.length!==6)return null;
+ if(provider==='xueqiu'){
+  return 'https://xueqiu.com/S/'+(market==='HK'?digits:market+digits);
+ }
  const symbol=market==='HK'?'HK'+String(Number(digits)).padStart(4,'0'):digits;
  return 'https://stockpage.10jqka.com.cn/'+symbol+'/';
 }
+function marketTitle(name,provider=marketProvider){return '查看 '+name+' 的'+MARKET_PROVIDERS[provider]+'行情'}
+function setMarketProvider(value){
+ marketProvider=normalizeMarketProvider(value);
+ try{window.localStorage.setItem(MARKET_PROVIDER_KEY,marketProvider)}catch(_){}
+ const select=$('market-provider');if(select)select.value=marketProvider;
+ document.querySelectorAll('[data-market-link]').forEach(link=>{
+  const url=marketPage({code:link.dataset.marketLink});
+  if(url)link.href=url;
+  link.title=marketTitle(link.dataset.marketName);
+ });
+ document.querySelectorAll('[data-market-provider-choice]').forEach(link=>{
+  link.dataset.current=String(link.dataset.marketProviderChoice===marketProvider);
+ });
+}
+function marketName(item){
+ const url=marketPage(item);
+ if(!url)return safe(item.name);
+ const title=marketTitle(item.name);
+ const choices=Object.entries(MARKET_PROVIDERS).map(([key,label])=>
+  '<a href="'+safe(marketPage(item,key))+'" target="_blank" rel="noopener noreferrer" data-market-provider-choice="'+key+'" data-current="'+String(key===marketProvider)+'">'+label+icon('external')+'</a>').join('');
+ return '<a class="tile-market-link" data-market-link="'+safe(item.code)+'" data-market-name="'+safe(item.name)+'" href="'+safe(url)+'" target="_blank" rel="noopener noreferrer" title="'+safe(title)+'">'+safe(item.name)+icon('external')+'</a>'+
+  '<span class="market-picker"><button type="button" class="market-picker-toggle" aria-label="选择 '+safe(item.name)+' 的行情平台" title="临时选择行情平台" aria-expanded="false"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 6 4 4 4-4"/></svg></button><span class="market-picker-panel" hidden>'+choices+'</span></span>';
+}
+function closeMarketPickers(except=null,restoreFocus=false){
+ document.querySelectorAll('.market-picker-toggle[aria-expanded="true"]').forEach(button=>{
+  if(button===except)return;
+  button.setAttribute('aria-expanded','false');
+  button.nextElementSibling.hidden=true;
+  const card=button.closest('.company-tile');if(card)card.classList.remove('market-picker-open');
+  if(restoreFocus)button.focus();
+ });
+}
+const marketProviderSelect=$('market-provider');
+if(marketProviderSelect)marketProviderSelect.value=marketProvider;
 function quoteDailyChange(q){
  if(!q||!q.valid||q.previousClose==null)return null;
  const prior=Number(q.previousClose),close=Number(q.close);
@@ -226,8 +269,7 @@ function companyTile(item,currentQuote=quoteFresh(item)){
  const change=quoteDailyChange(q);
  const changeLabel=change==null?'日涨跌 —':'日涨跌 '+(change>0?'+':'')+change.toFixed(2)+'%';
  const changeClass=change==null?'unknown':change>0?'up':change<0?'down':'flat';
- const marketUrl=marketPage(item);
- const name=marketUrl?'<a class="tile-market-link" href="'+safe(marketUrl)+'" target="_blank" rel="noopener noreferrer" title="查看 '+safe(item.name)+' 的'+'同花顺'+'行情">'+safe(item.name)+icon('external')+'</a>':safe(item.name);
+ const name=marketName(item);
  return '<article class="company-tile" data-company data-match="'+safe((item.name+' '+item.code+' '+item.sector).toLowerCase())+'" data-market="'+safe(item.market)+'">'+
  '<div class="tile-card-head"><div class="tile-identity"><span class="tile-sector">'+safe(item.sector)+'</span><h3>'+name+'</h3><p>'+safe(item.code)+' <span>·</span> '+safe(item.horizon)+'</p></div>'+
  '<div class="tile-quote"><span>有效收盘价</span><strong class="tile-quote-price'+(q?'':' is-missing')+'">'+safe(t.price)+'</strong><div class="tile-quote-bottom"><small>'+safe(t.date)+'</small><span class="tile-day-change '+changeClass+'">'+safe(changeLabel)+'</span></div></div></div>'+
@@ -364,6 +406,16 @@ function navigate(){
  render();window.scrollTo(0,0);
 }
 document.addEventListener('click',event=>{
+ const picker=event.target.closest('.market-picker-toggle');
+ if(picker){
+  const opening=picker.getAttribute('aria-expanded')!=='true';
+  closeMarketPickers(picker);
+  picker.setAttribute('aria-expanded',String(opening));
+  picker.nextElementSibling.hidden=!opening;
+  const card=picker.closest('.company-tile');if(card)card.classList.toggle('market-picker-open',opening);
+  return;
+ }
+ closeMarketPickers();
  const scroll=event.target.closest('[data-scroll]');if(scroll){const item=$(scroll.dataset.scroll);if(item)item.scrollIntoView({behavior:'smooth',block:'start'});return}
  const scan=event.target.closest('[data-op-filter]');if(scan){state.opFilter=scan.dataset.opFilter;render();return}
  const market=event.target.closest('[data-market-filter]');if(market){state.market=market.dataset.marketFilter;filter();return}
@@ -373,7 +425,11 @@ document.addEventListener('click',event=>{
  if(event.target.closest('#shade')){document.body.classList.remove('mobile-open');return}
  const link=event.target.closest('a[href^="#/"]');if(link){if(link.hash===location.hash)navigate();else{state.term='';state.market='全部'}}
 });
-document.addEventListener('change',event=>{if(event.target.id==='scan-sector'){state.opSector=event.target.value;render()}});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMarketPickers(null,true)});
+document.addEventListener('change',event=>{
+ if(event.target.id==='market-provider'){setMarketProvider(event.target.value);return}
+ if(event.target.id==='scan-sector'){state.opSector=event.target.value;render()}
+});
 document.addEventListener('input',event=>{if(event.target.id==='search'){state.term=event.target.value.trim();filter()}});
 window.addEventListener('hashchange',navigate);
 function quoteFingerprint(quotes){
@@ -453,6 +509,6 @@ async function start(){
   render();
  }catch(err){$('content').innerHTML='<div class="load-fail"><h1>研究数据加载失败</h1><p>'+safe(err.message)+'</p><p>请通过 GitHub Pages 或本地 HTTP 服务打开，并检查 Markdown 文档格式。</p><a href="'+ORIGINAL+'" target="_blank" rel="noopener noreferrer">打开原始文件 ↗</a></div>'}
 }
-window.AtlasResearch={parseMarkdown,parseQuotes,dayAge,benchmarkInfo,ratioClass,companyTile,marketPage,quoteDailyChange,renderMarkdown,graph,detail,catalog,overview,opportunities,discountInfo,modelOld,refreshQuotes};
+window.AtlasResearch={parseMarkdown,parseQuotes,dayAge,benchmarkInfo,ratioClass,companyTile,marketPage,getMarketProvider,setMarketProvider,quoteDailyChange,renderMarkdown,graph,detail,catalog,overview,opportunities,discountInfo,modelOld,refreshQuotes};
 start();
 })();

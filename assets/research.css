@@ -650,3 +650,33 @@ svg{vertical-align:middle;flex-shrink:0}a,button{transition:background-color .18
  .top-quote-status{font-size:0}
  .top-quote-status::after{content:attr(data-mobile);font-size:10px}
 }
+
+/* Quote website preference and one-off card links (not the quote feed). */
+.market-provider-control select{min-width:60px;max-width:80px}
+.market-picker{position:relative;display:inline-block;vertical-align:middle;margin-left:3px;z-index:4;letter-spacing:0}
+.market-picker-toggle{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;width:26px;height:26px;padding:0;border:1px solid transparent;border-radius:6px;background:transparent;color:var(--muted)}
+.market-picker-toggle:hover,.market-picker-toggle[aria-expanded="true"]{border-color:var(--line);background:var(--paper);color:var(--ink)}
+.market-picker-toggle:focus-visible,.market-picker-panel a:focus-visible{outline:2px solid #839ff5;outline-offset:2px}
+.market-picker-panel{position:absolute;top:calc(100% + 5px);left:0;min-width:144px;padding:5px;border:1px solid var(--line);border-radius:9px;background:var(--white);box-shadow:0 8px 24px #0002;font-size:12px;line-height:1.5;font-weight:600;color:var(--ink);z-index:5}
+.market-picker-panel[hidden]{display:none}
+.market-picker-panel a{display:flex;align-items:center;gap:6px;white-space:nowrap;padding:8px;border-radius:5px}
+.market-picker-panel a:hover{background:var(--paper)}
+.market-picker-panel a svg{width:12px;height:12px;color:var(--muted);margin-left:auto}
+.market-picker-panel a[data-current="true"]::after{content:"默认";font-size:10px;color:var(--muted);font-weight:400}
+.company-tile.market-picker-open{overflow:visible;z-index:8}
+.company-tile.market-picker-open .tile-foot{border-radius:0 0 14px 14px}
+:root[data-theme="dark"] .market-picker-panel{background:#202f46;border-color:#435677;box-shadow:0 8px 24px #0005}
+@media(max-width:1140px){.top-utilities{gap:10px}.top-label{display:none}}
+@media(max-width:650px){
+ .market-provider-control select{min-width:52px;max-width:65px}
+ .market-picker-panel{left:auto;right:0}
+ .market-picker-toggle{width:30px;height:30px}
+ .top-path{min-width:0}
+ .top-path b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .top-utilities{flex-shrink:0;gap:6px}
+}
+@media(max-width:420px){
+ #topbar{height:auto;min-height:62px;flex-wrap:wrap;gap:4px;padding-top:7px;padding-bottom:7px}
+ .top-path{flex-basis:100%}
+ .top-utilities{justify-content:flex-end;width:100%}
+}

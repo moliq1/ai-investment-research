@@ -16,6 +16,9 @@ assert.match(script,/QUOTE_REFRESH_INTERVAL_MS=5\*60\*1000/);
 assert.match(script,/MARKET\+'\?ts='\+now/);
 
 assert.ok(html.includes('id="theme-mode"'));
+assert.ok(html.includes('id="market-provider"'));
+assert.ok(html.includes('<option value="ths">同花顺</option>'));
+assert.ok(html.includes('<option value="xueqiu">雪球</option>'));
 assert.ok(html.includes('<option value="system">跟随系统</option>'));
 assert.ok(html.includes('<option value="light">浅色</option>'));
 assert.ok(html.includes('<option value="dark">深色</option>'));
@@ -185,7 +188,7 @@ assert.ok(stylesheet.includes('.scenario-row{display:flex;flex-direction:column;
 assert.ok(stylesheet.includes('.scenario-row-head{display:flex;width:100%;align-self:stretch;'),'The caption head must match full-width price tracks');
 ;
 assert.ok(!stylesheet.includes('grid-template-columns:38px minmax(0,1fr) 128px;'));
-// Card titles always open Tonghuashun; HK stockpage symbols have >=4 digits.
+// Card titles default to Tonghuashun; HK stockpage symbols have >=4 digits.
 const aLink=app.marketPage({code:'600183.SH'});
 assert.equal(aLink,'https://stockpage.10jqka.com.cn/600183/');
 assert.equal(app.marketPage({code:'000807.SZ'}),'https://stockpage.10jqka.com.cn/000807/');
@@ -196,6 +199,52 @@ for(const code of ['00522','00992','02099','02899','00005','10000']){
 assert.equal(app.marketPage({code:'00522.HK'}),'https://stockpage.10jqka.com.cn/HK0522/');
 assert.equal(app.marketPage({code:'00992.HK'}),'https://stockpage.10jqka.com.cn/HK0992/');
 assert.equal(app.marketPage({code:'bad'}),null);
+assert.equal(app.getMarketProvider(),'ths');
+assert.equal(app.marketPage({code:'601899.SH'},'xueqiu'),'https://xueqiu.com/S/SH601899');
+assert.equal(app.marketPage({code:'000426.SZ'},'xueqiu'),'https://xueqiu.com/S/SZ000426');
+for(const code of ['00522','00992','02099','02899','00005','10000']){
+ assert.equal(app.marketPage({code:code+'.HK'},'xueqiu'),'https://xueqiu.com/S/'+code);
+}
+assert.equal(app.marketPage({code:'bad'},'xueqiu'),null);
+assert.equal(app.marketPage({code:'12345.SH'},'xueqiu'),null);
+assert.equal(app.marketPage({code:'123456.HK'},'xueqiu'),null);
+app.setMarketProvider('xueqiu');
+assert.equal(app.getMarketProvider(),'xueqiu');
+assert.equal(app.marketPage({code:'601899.SH'}),'https://xueqiu.com/S/SH601899');
+const xueqiuCard=app.companyTile(data.items.find(x=>x.code==='601899.SH'),null);
+assert.match(xueqiuCard,/data-market-link="601899.SH"[^>]*href="https:\/\/xueqiu\.com\/S\/SH601899"/);
+assert.ok(xueqiuCard.includes('雪球行情'));
+assert.ok(xueqiuCard.includes('data-market-provider-choice="ths" data-current="false"'));
+assert.ok(xueqiuCard.includes('data-market-provider-choice="xueqiu" data-current="true"'));
+assert.ok(xueqiuCard.includes('href="#/company/601899.SH"'));
+app.setMarketProvider('invalid');
+assert.equal(app.getMarketProvider(),'ths');
+// Saved preference, change existing links without re-rendering, and storage failure fallback.
+function providerHarness(saved,blocked=false){
+ const store={value:saved,getItem(key){assert.equal(key,'alpha-atlas-market-provider');if(blocked)throw Error('blocked');return this.value},setItem(key,value){assert.equal(key,'alpha-atlas-market-provider');if(blocked)throw Error('blocked');this.value=value}};
+ const select={value:null};
+ const link={dataset:{marketLink:'02899.HK',marketName:'紫金矿业'},href:'',title:''};
+ const choices=['ths','xueqiu'].map(key=>({dataset:{marketProviderChoice:key}}));
+ const handlers={};
+ const doc={getElementById:id=>id==='market-provider'?select:fake,addEventListener:(name,fn)=>handlers[name]=fn,querySelectorAll:q=>q==='[data-market-link]'?[link]:q==='[data-market-provider-choice]'?choices:[]};
+ const win={localStorage:store,addEventListener(){},location:{hash:'#/overview'}};
+ vm.runInNewContext(script,{window:win,document:doc,fetch:()=>new Promise(()=>{}),console,location:win.location});
+ return {app:win.AtlasResearch,store,select,link,choices,handlers};
+}
+const pref=providerHarness('xueqiu');
+assert.equal(pref.select.value,'xueqiu');
+assert.equal(pref.app.marketPage({code:'02899.HK'}),'https://xueqiu.com/S/02899');
+pref.handlers.change({target:{id:'market-provider',value:'ths'}});
+assert.equal(pref.store.value,'ths');
+assert.equal(pref.link.href,'https://stockpage.10jqka.com.cn/HK2899/');
+assert.ok(pref.link.title.includes('同花顺行情'));
+assert.equal(pref.choices[0].dataset.current,'true');
+assert.equal(pref.choices[1].dataset.current,'false');
+const blockedPref=providerHarness(null,true);
+assert.equal(blockedPref.app.getMarketProvider(),'ths');
+blockedPref.app.setMarketProvider('xueqiu');
+assert.equal(blockedPref.app.getMarketProvider(),'xueqiu');
+assert.equal(blockedPref.link.href,'https://xueqiu.com/S/02899');
 const pct={valid:true,close:101.23,previousClose:100};
 assert.ok(Math.abs(app.quoteDailyChange(pct)-1.23)<1e-8);
 assert.ok(Math.abs(app.quoteDailyChange({valid:true,close:98,previousClose:100})+2)<1e-8);
