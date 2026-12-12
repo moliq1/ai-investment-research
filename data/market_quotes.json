@@ -43,7 +43,7 @@
       "market": "港股",
       "symbol": "2259.HK",
       "currency": "HK$",
-      "close": 117.0,
+      "close": 117,
       "closeDate": "2026-12-11",
       "sourceUrl": "https://finance.yahoo.com/quote/2259.HK/history/",
       "previousClose": 119.4,
@@ -67,7 +67,7 @@
       "market": "A股",
       "symbol": "600988.SS",
       "currency": "¥",
-      "close": 39.0,
+      "close": 39,
       "closeDate": "2026-12-11",
       "sourceUrl": "https://finance.yahoo.com/quote/600988.SS/history/",
       "previousClose": 41.3,
@@ -307,7 +307,7 @@
       "market": "A股",
       "symbol": "688498.SS",
       "currency": "¥",
-      "close": 730.0,
+      "close": 730,
       "closeDate": "2026-12-11",
       "sourceUrl": "https://finance.yahoo.com/quote/688498.SS/history/",
       "previousClose": 757.81,
@@ -443,7 +443,7 @@
       "closeDate": "2026-12-11",
       "sourceUrl": "https://finance.yahoo.com/quote/600875.SS/history/",
       "previousClose": 20.52,
-      "changePercent": 0.0
+      "changePercent": 0
     },
     {
       "code": "01072.HK",
@@ -659,7 +659,7 @@
       "closeDate": "2026-12-11",
       "sourceUrl": "https://finance.yahoo.com/quote/600985.SS/history/",
       "previousClose": 13.85,
-      "changePercent": 0.0
+      "changePercent": 0
     },
     {
       "code": "600188.SH",
@@ -770,6 +770,18 @@
       "changePercent": 0.59
     },
     {
+      "code": "600926.SH",
+      "name": "杭州银行",
+      "market": "A股",
+      "symbol": "600926.SS",
+      "currency": "¥",
+      "close": 17.87,
+      "closeDate": "2026-12-11",
+      "sourceUrl": "https://cn.investing.com/equities/bank-of-hangzhou-co-ltd-historical-data",
+      "previousClose": 17.95,
+      "changePercent": -0.45
+    },
+    {
       "code": "02888.HK",
       "name": "渣打集团",
       "market": "港股",
@@ -847,7 +859,7 @@
       "market": "A股",
       "symbol": "600519.SS",
       "currency": "¥",
-      "close": 1542.0,
+      "close": 1542,
       "closeDate": "2026-12-11",
       "sourceUrl": "https://finance.yahoo.com/quote/600519.SS/history/",
       "previousClose": 1525.52,
@@ -947,7 +959,7 @@
       "closeDate": "2026-12-11",
       "sourceUrl": "https://finance.yahoo.com/quote/002415.SZ/history/",
       "previousClose": 35.49,
-      "changePercent": -2.0
+      "changePercent": -2
     }
   ]
 }
