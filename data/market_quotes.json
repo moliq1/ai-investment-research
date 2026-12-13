@@ -972,6 +972,18 @@
       "sourceUrl": "https://finance.yahoo.com/quote/002415.SZ/history/",
       "previousClose": 35.49,
       "changePercent": -2
+    },
+    {
+      "code": "00700.HK",
+      "name": "腾讯控股",
+      "market": "港股",
+      "symbol": "0700.HK",
+      "currency": "HK$",
+      "close": 347.2,
+      "closeDate": "2026-12-11",
+      "sourceUrl": "https://stockanalysis.com/quote/hkg/0700/history/",
+      "previousClose": 349.4,
+      "changePercent": -0.63
     }
   ]
 }
