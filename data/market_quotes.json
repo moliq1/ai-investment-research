@@ -506,6 +506,18 @@
       "changePercent": 1.78
     },
     {
+      "code": "01681.HK",
+      "name": "康臣药业",
+      "market": "港股",
+      "symbol": "1681.HK",
+      "currency": "HK$",
+      "close": 15.93,
+      "closeDate": "2026-12-11",
+      "sourceUrl": "https://www.hstong.com/news/detail/10261211199295257",
+      "previousClose": 15.91,
+      "changePercent": 0.13
+    },
+    {
       "code": "600276.SH",
       "name": "恒瑞医药",
       "market": "A股",
