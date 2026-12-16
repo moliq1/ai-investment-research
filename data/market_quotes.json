@@ -900,8 +900,8 @@
       "sourceUrl": "https://finance.yahoo.com/quote/600887.SS/history/",
       "previousClose": 34.44,
       "changePercent": -1.1,
-      "cashDividend": 0.42,
-      "rawPreviousClose": 34.86
+      "rawPreviousClose": 34.86,
+      "cashDividend": 0.42
     },
     {
       "code": "600941.SH",
