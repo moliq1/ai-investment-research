@@ -31,7 +31,7 @@
       "market": "港股",
       "symbol": "3330.HK",
       "currency": "HK$",
-      "close": 15.0,
+      "close": 15,
       "closeDate": "2026-12-16",
       "sourceUrl": "https://finance.yahoo.com/quote/3330.HK/history/",
       "previousClose": 15.23,
@@ -175,7 +175,7 @@
       "market": "港股",
       "symbol": "2099.HK",
       "currency": "HK$",
-      "close": 147.0,
+      "close": 147,
       "closeDate": "2026-12-16",
       "sourceUrl": "https://finance.yahoo.com/quote/2099.HK/history/",
       "previousClose": 148.9,
@@ -190,7 +190,7 @@
       "close": 949.5,
       "closeDate": "2026-12-16",
       "sourceUrl": "https://finance.yahoo.com/quote/688256.SS/history/",
-      "previousClose": 986.0,
+      "previousClose": 986,
       "changePercent": -3.7
     },
     {
@@ -307,7 +307,7 @@
       "market": "A股",
       "symbol": "688498.SS",
       "currency": "¥",
-      "close": 816.0,
+      "close": 816,
       "closeDate": "2026-12-16",
       "sourceUrl": "https://finance.yahoo.com/quote/688498.SS/history/",
       "previousClose": 728.81,
@@ -334,7 +334,7 @@
       "close": 84.05,
       "closeDate": "2026-12-16",
       "sourceUrl": "https://finance.yahoo.com/quote/0522.HK/history/",
-      "previousClose": 83.0,
+      "previousClose": 83,
       "changePercent": 1.27
     },
     {
@@ -346,7 +346,7 @@
       "close": 254.5,
       "closeDate": "2026-12-16",
       "sourceUrl": "https://finance.yahoo.com/quote/601869.SS/history/",
-      "previousClose": 250.0,
+      "previousClose": 250,
       "changePercent": 1.8
     },
     {
@@ -367,7 +367,7 @@
       "market": "A股",
       "symbol": "300308.SZ",
       "currency": "¥",
-      "close": 445.0,
+      "close": 445,
       "closeDate": "2026-12-16",
       "sourceUrl": "https://finance.yahoo.com/quote/300308.SZ/history/",
       "previousClose": 418.18,
@@ -502,7 +502,7 @@
       "close": 297.6,
       "closeDate": "2026-12-16",
       "sourceUrl": "https://finance.yahoo.com/quote/3750.HK/history/",
-      "previousClose": 295.0,
+      "previousClose": 295,
       "changePercent": 0.88
     },
     {
@@ -778,7 +778,7 @@
       "close": 101.1,
       "closeDate": "2026-12-16",
       "sourceUrl": "https://finance.yahoo.com/quote/0300.HK/history/",
-      "previousClose": 103.0,
+      "previousClose": 103,
       "changePercent": -1.84
     },
     {
@@ -886,7 +886,7 @@
       "close": 1514.02,
       "closeDate": "2026-12-16",
       "sourceUrl": "https://finance.yahoo.com/quote/600519.SS/history/",
-      "previousClose": 1525.0,
+      "previousClose": 1525,
       "changePercent": -0.72
     },
     {
@@ -924,7 +924,7 @@
       "close": 77.7,
       "closeDate": "2026-12-16",
       "sourceUrl": "https://finance.yahoo.com/quote/0941.HK/history/",
-      "previousClose": 78.0,
+      "previousClose": 78,
       "changePercent": -0.38
     },
     {
@@ -950,6 +950,18 @@
       "sourceUrl": "https://finance.yahoo.com/quote/1919.HK/history/",
       "previousClose": 16.7,
       "changePercent": -0.6
+    },
+    {
+      "code": "03998.HK",
+      "name": "波司登",
+      "market": "港股",
+      "symbol": "3998.HK",
+      "currency": "HK$",
+      "close": 4.735,
+      "closeDate": "2026-12-16",
+      "sourceUrl": "https://www.laohu8.com/m/hq/s/03998/",
+      "previousClose": 4.815,
+      "changePercent": -1.66
     },
     {
       "code": "03306.HK",
