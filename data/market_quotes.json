@@ -7,11 +7,11 @@
       "market": "A股",
       "symbol": "000408.SZ",
       "currency": "¥",
-      "close": 61.92,
-      "closeDate": "2026-12-16",
-      "sourceUrl": "https://stock.stockstar.com/RB2026121600039041.shtml",
-      "previousClose": 61.34,
-      "changePercent": 0.95
+      "close": 62.24,
+      "closeDate": "2026-12-17",
+      "sourceUrl": "https://finance.yahoo.com/quote/000408.SZ/history/",
+      "previousClose": 61.92,
+      "changePercent": 0.52
     },
     {
       "code": "01818.HK",
