@@ -182,6 +182,30 @@
       "changePercent": -1.28
     },
     {
+      "code": "688981.SH",
+      "name": "中芯国际",
+      "market": "A股",
+      "symbol": "688981.SS",
+      "currency": "¥",
+      "close": 119.72,
+      "closeDate": "2026-12-16",
+      "sourceUrl": "https://www.laocaifu.com/stock/688981/lishi",
+      "previousClose": 121.16,
+      "changePercent": -1.19
+    },
+    {
+      "code": "00981.HK",
+      "name": "中芯国际",
+      "market": "港股",
+      "symbol": "0981.HK",
+      "currency": "HK$",
+      "close": 49.98,
+      "closeDate": "2026-12-16",
+      "sourceUrl": "https://www.investing.com/equities/smic-historical-data",
+      "previousClose": 50.85,
+      "changePercent": -1.71
+    },
+    {
       "code": "688256.SH",
       "name": "寒武纪",
       "market": "A股",
