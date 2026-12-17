@@ -910,8 +910,8 @@
       "close": 50.25,
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/3968.HK/history/",
-      "previousClose": null,
-      "changePercent": null
+      "previousClose": 51.1,
+      "changePercent": -1.66
     },
     {
       "code": "600519.SH",
@@ -994,8 +994,8 @@
       "close": 4.535,
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/3998.HK/history/",
-      "previousClose": null,
-      "changePercent": null
+      "previousClose": 4.735,
+      "changePercent": -4.22
     },
     {
       "code": "03306.HK",
