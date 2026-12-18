@@ -46,7 +46,7 @@
       "close": 15.63,
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/3330.HK/history/",
-      "previousClose": 15.0,
+      "previousClose": 15,
       "changePercent": 4.2
     },
     {
@@ -190,7 +190,7 @@
       "close": 148.1,
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/2099.HK/history/",
-      "previousClose": 147.0,
+      "previousClose": 147,
       "changePercent": 0.75
     },
     {
@@ -331,7 +331,7 @@
       "market": "A股",
       "symbol": "688012.SS",
       "currency": "¥",
-      "close": 271.0,
+      "close": 271,
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/688012.SS/history/",
       "previousClose": 273.38,
@@ -346,7 +346,7 @@
       "close": 808.99,
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/688498.SS/history/",
-      "previousClose": 816.0,
+      "previousClose": 816,
       "changePercent": -0.86
     },
     {
@@ -406,7 +406,7 @@
       "close": 457.99,
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/300308.SZ/history/",
-      "previousClose": 445.0,
+      "previousClose": 445,
       "changePercent": 2.92
     },
     {
@@ -415,7 +415,7 @@
       "market": "港股",
       "symbol": "3308.HK",
       "currency": "HK$",
-      "close": 550.0,
+      "close": 550,
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/3308.HK/history/",
       "previousClose": 525.5,
@@ -691,7 +691,7 @@
       "market": "港股",
       "symbol": "1088.HK",
       "currency": "HK$",
-      "close": 41.0,
+      "close": 41,
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/1088.HK/history/",
       "previousClose": 41.42,
@@ -744,6 +744,18 @@
       "sourceUrl": "https://finance.yahoo.com/quote/601225.SS/history/",
       "previousClose": 28.98,
       "changePercent": 0.76
+    },
+    {
+      "code": "600886.SH",
+      "name": "国投电力",
+      "market": "A股",
+      "symbol": "600886.SS",
+      "currency": "¥",
+      "close": 15.88,
+      "closeDate": "2026-12-17",
+      "sourceUrl": "https://cn.investing.com/equities/huajing-historical-data",
+      "previousClose": 15.93,
+      "changePercent": -0.31
     },
     {
       "code": "00836.HK",
@@ -811,7 +823,7 @@
       "market": "港股",
       "symbol": "0300.HK",
       "currency": "HK$",
-      "close": 101.0,
+      "close": 101,
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/0300.HK/history/",
       "previousClose": 101.1,
@@ -919,7 +931,7 @@
       "market": "A股",
       "symbol": "600519.SS",
       "currency": "¥",
-      "close": 1512.0,
+      "close": 1512,
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/600519.SS/history/",
       "previousClose": 1514.02,
@@ -935,7 +947,7 @@
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/600887.SS/history/",
       "previousClose": 34.06,
-      "changePercent": -2.0
+      "changePercent": -2
     },
     {
       "code": "600941.SH",
@@ -1039,7 +1051,7 @@
       "market": "港股",
       "symbol": "0700.HK",
       "currency": "HK$",
-      "close": 342.0,
+      "close": 342,
       "closeDate": "2026-12-17",
       "sourceUrl": "https://finance.yahoo.com/quote/0700.HK/history/",
       "previousClose": 342.4,
