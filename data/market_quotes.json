@@ -746,6 +746,30 @@
       "changePercent": 0.76
     },
     {
+      "code": "003816.SZ",
+      "name": "中广核电力",
+      "market": "A股",
+      "symbol": "003816.SZ",
+      "currency": "¥",
+      "close": 4.69,
+      "closeDate": "2026-12-17",
+      "sourceUrl": "https://cn.investing.com/equities/cgn-power-historical-data",
+      "previousClose": 4.83,
+      "changePercent": -2.9
+    },
+    {
+      "code": "01816.HK",
+      "name": "中广核电力",
+      "market": "港股",
+      "symbol": "1816.HK",
+      "currency": "HK$",
+      "close": 3.19,
+      "closeDate": "2026-12-17",
+      "sourceUrl": "https://cn.investing.com/equities/cgn-power-co-ltd-historical-data",
+      "previousClose": 3.29,
+      "changePercent": -3.04
+    },
+    {
       "code": "600886.SH",
       "name": "国投电力",
       "market": "A股",
