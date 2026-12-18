@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "quotes": [
     {
+      "code": "01208.HK",
+      "name": "五矿资源",
+      "market": "港股",
+      "symbol": "1208.HK",
+      "currency": "HK$",
+      "close": 5.95,
+      "closeDate": "2026-12-17",
+      "sourceUrl": "https://www.investing.com/equities/mmg-historical-data",
+      "previousClose": 5.81,
+      "changePercent": 2.41
+    },
+    {
       "code": "000408.SZ",
       "name": "藏格矿业",
       "market": "A股",
