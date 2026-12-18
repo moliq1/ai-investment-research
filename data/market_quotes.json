@@ -972,8 +972,8 @@
       "sourceUrl": "https://finance.yahoo.com/quote/600519.SS/history/",
       "previousClose": 1486.4,
       "changePercent": 2.02,
-      "cashDividend": 25.6,
-      "rawPreviousClose": 1512.0
+      "rawPreviousClose": 1512.0,
+      "cashDividend": 25.6
     },
     {
       "code": "600887.SH",
