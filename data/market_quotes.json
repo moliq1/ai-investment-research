@@ -518,6 +518,18 @@
       "changePercent": 0.1
     },
     {
+      "code": "605117.SH",
+      "name": "德业股份",
+      "market": "A股",
+      "symbol": "605117.SS",
+      "currency": "¥",
+      "close": 63.8,
+      "closeDate": "2026-12-18",
+      "sourceUrl": "https://cn.investing.com/equities/ningbo-deye-tech-historical-data",
+      "previousClose": 63.48,
+      "changePercent": 0.5
+    },
+    {
       "code": "300274.SZ",
       "name": "阳光电源",
       "market": "A股",
