@@ -840,8 +840,8 @@
       "sourceUrl": "https://finance.yahoo.com/quote/002475.SZ/history/",
       "previousClose": 48.69,
       "changePercent": -3.16,
-      "cashDividend": 0.060055,
-      "rawPreviousClose": 48.75
+      "rawPreviousClose": 48.75,
+      "cashDividend": 0.060055
     },
     {
       "code": "02475.HK",
