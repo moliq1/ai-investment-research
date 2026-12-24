@@ -1118,6 +1118,30 @@
       "sourceUrl": "https://finance.yahoo.com/quote/1318.HK/history/",
       "previousClose": 54.5,
       "changePercent": 1.28
+    },
+    {
+      "code": "601766.SH",
+      "name": "中国中车",
+      "market": "A股",
+      "symbol": "601766.SS",
+      "currency": "¥",
+      "close": 6.65,
+      "closeDate": "2026-12-24",
+      "sourceUrl": "https://finance.yahoo.com/quote/601766.SS/history/",
+      "previousClose": 6.77,
+      "changePercent": -1.77
+    },
+    {
+      "code": "01766.HK",
+      "name": "中国中车",
+      "market": "港股",
+      "symbol": "1766.HK",
+      "currency": "HK$",
+      "close": 5.635,
+      "closeDate": "2026-12-24",
+      "sourceUrl": "https://finance.yahoo.com/quote/1766.HK/history/",
+      "previousClose": 5.78,
+      "changePercent": -2.51
     }
   ]
 }
