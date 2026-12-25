@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "quotes": [
     {
+      "code": "000975.SZ",
+      "name": "山金国际",
+      "market": "A股",
+      "symbol": "000975.SZ",
+      "currency": "¥",
+      "close": 25.56,
+      "closeDate": "2026-12-24",
+      "sourceUrl": "https://hk.finance.yahoo.com/quote/000975.SZ/history/",
+      "previousClose": 25.54,
+      "changePercent": 0.08
+    },
+    {
       "code": "01208.HK",
       "name": "五矿资源",
       "market": "港股",
