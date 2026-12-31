@@ -4,8 +4,8 @@ on:
   schedule:
     # GitHub's schedule uses UTC. China Standard Time = UTC+8.
     # Run after both A-share and Hong Kong closing sessions.
-    - cron: '30 10 * * 1-5' # Beijing 18:30 (primary)
-    - cron: '30 13 * * 1-5' # Beijing 21:30 (retry in case quotes lag)
+    - cron: '0 9 * * 1-5' # Beijing 17:00 (primary)
+    - cron: '0 12 * * 1-5' # Beijing 20:00 (retry in case quotes lag)
   workflow_dispatch:
 
 permissions:

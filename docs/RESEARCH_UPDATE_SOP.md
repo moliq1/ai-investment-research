@@ -27,7 +27,7 @@
 | `assets/research.js`、`index.html` | 网页解析主 MD、显示 A/H 估值与“低估发现” | 改动数据结构或新的公司标题语法时，需同步检查/修改解析器；公司名称行情跳转统一使用同花顺：A 股六位代码；港股至少四位（`00522.HK → HK0522`、`00992.HK → HK0992`） |
 | `scripts/build_site.py` | 生成 `.site/` 网页发布包 | 目前仅复制首页、样式/脚本、主 MD、行情 JSON；**不会复制 reports 文件夹** |
 | `.github/workflows/pages.yml` | `main` 推送后校验、构建并部署 GitHub Pages | **先看本次运行状态，不仅看是否触发** |
-| `.github/workflows/quotes.yml` | A/H 收盘快照计划任务及独立部署 | 现设北京时间工作日 18:30 与 21:30 尝试，不保证每次有新行情 |
+| `.github/workflows/quotes.yml` | A/H 收盘快照计划任务及独立部署 | 现设北京时间工作日 17:00 与 20:00 尝试，不保证每次有新行情 |
 | `tests/test_markdown_valuations.py`、`tests/test_market_quotes.py`、`tests/smoke_research.js` | 主表结构、A/H 行情覆盖、页面解析和渲染校验 | 不能为了通过测试随意删数据；新合法结构出现时调整测试与解析器 |
 | `docs/RESEARCH_UPDATE_SOP.md` | 本 SOP | 仓库工作流或业务规范发生变化时同步维护 |
 
